@@ -355,6 +355,27 @@ jobs:
       with:
         path: artifacts
 
+    # Publish only the packages and the checksums. The bare driver libraries
+    # are in the packages, and the Linux and both Raspberry Pi builds would
+    # all upload a libvscpl2drv-tasmota.so, of which the release would keep
+    # only one. The checksum files keep only the lines of published files.
+    - name: Keep only packages and checksums
+      shell: bash
+      run: |
+        set -euo pipefail
+        cd artifacts
+        for d in */; do
+          find "$d" -mindepth 2 -type f -delete
+          find "$d" -maxdepth 1 -type f ! -name 'SHA256SUMS*' ! -name '*.deb' ! -name '*.rpm' \
+            ! -name '*.tar.gz' ! -name '*.tgz' ! -name '*.zip' ! -name '*.exe' -delete
+          for s in "$d"SHA256SUMS*; do
+            [ -f "$s" ] || continue
+            grep -E ' \*[^/]+\.(deb|rpm|tar\.gz|tgz|zip|exe)$' "$s" > "$s.new" || true
+            mv "$s.new" "$s"
+          done
+        done
+        find . -type f | sort
+
     - name: Create Release
       uses: softprops/action-gh-release@v3
       with:

@@ -126,9 +126,13 @@ if(WIN32)
     install(PROGRAMS $<TARGET_FILE:testapp>
             RENAME vscpl2drv-tasmota-test.exe
             DESTINATION bin)
-    # Dependency DLLs copied next to the build output (vcpkg applocal)
-    file(GLOB deps_files "${CMAKE_BINARY_DIR}/Release/*.dll")
-    install(FILES ${deps_files} DESTINATION bin)
+    # Dependency DLLs (libcurl, zlib) copied next to the build output by
+    # vcpkg applocal. Looked for at install time: at configure time the
+    # folder is still empty.
+    install(DIRECTORY "${CMAKE_BINARY_DIR}/Release/"
+            DESTINATION bin
+            FILES_MATCHING PATTERN "*.dll"
+            PATTERN "vscpl2drv-tasmota.dll" EXCLUDE)
     install(FILES LICENSE README.md resources/example-config.json DESTINATION .)
 else()
     # VSCP level II drivers are expected in /var/lib/vscp/drivers/level2

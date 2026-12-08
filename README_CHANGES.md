@@ -7,6 +7,9 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Windows packages (installer and zip) now include the libcurl and zlib DLLs the driver needs
+- Releases hold only the packages and their checksums, not the bare driver libraries, which were in the packages and overwrote each other
+
 ## 2026.12.3 - 2026-12-08
 
 - First version: devices running the Tasmota firmware as VSCP nodes, through the Tasmota HTTP command API
