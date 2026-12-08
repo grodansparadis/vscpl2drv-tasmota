@@ -7,6 +7,8 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+## 2026.12.3 - 2026-12-08
+
 - First version: devices running the Tasmota firmware as VSCP nodes, through the Tasmota HTTP command API
 - Finds devices from a host list and by scanning networks; New node online, Who is there? response, heartbeats
 - On/Off events for the outputs (POWER, POWER1-n); power, current, voltage, energy and power factor measurements from the energy monitor, one meter per channel
