@@ -1,0 +1,47 @@
+{
+    "password": "",
+    "scan": [ "192.168.1.0/24" ],
+    "scan-interval": 600,
+    "scan-timeout": 1500,
+    "scan-parallel": 32,
+    "parallel-requests": 64,
+    "poll-interval": 5,
+    "request-timeout": 3000,
+    "offline-after": 3,
+    "retry-interval": 30,
+    "heartbeat-interval": 60,
+    "measurement-interval": 60,
+    "zone": 0,
+    "mdf-url": "",
+    "deadband": {
+        "power": 1.0,
+        "current": 0.05,
+        "voltage": 2.0,
+        "energy": 1.0,
+        "power-factor": 0.05
+    },
+    "logging": {
+        "console-enable": true,
+        "console-level": "info",
+        "file-enable": false,
+        "file-path": "/var/log/vscp/vscpl2drv-tasmota.log",
+        "file-level": "info",
+        "file-max-size": 5242880,
+        "file-max-files": 7
+    },
+    "devices": [
+        {
+            "host": "192.168.1.53",
+            "name": "Garage lights",
+            "index": 1,
+            "zone": 1,
+            "subzone": 1
+        },
+        {
+            "mac": "A8:03:2A:B1:23:45",
+            "name": "Heat pump meter",
+            "index": 2,
+            "password": "secret"
+        }
+    ]
+}

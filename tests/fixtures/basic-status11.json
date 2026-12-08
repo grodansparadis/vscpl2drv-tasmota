@@ -1,0 +1,26 @@
+{
+  "StatusSTS": {
+    "Time": "2026-12-08T21:43:14",
+    "Uptime": "13T00:51:46",
+    "UptimeSec": 1126306,
+    "Heap": 23,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 25,
+    "MqttCount": 0,
+    "POWER": "OFF",
+    "Wifi": {
+      "AP": 1,
+      "SSId": "example-wifi",
+      "BSSId": "02:00:00:00:00:01",
+      "Channel": 3,
+      "Mode": "11n",
+      "RSSI": 90,
+      "Signal": -55,
+      "LinkCount": 17,
+      "Downtime": "0T00:25:36"
+    },
+    "Hostname": "tasmota-3D4E5F-3679",
+    "IPAddress": "192.168.1.20"
+  }
+}
