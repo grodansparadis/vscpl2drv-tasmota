@@ -8,6 +8,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 ## Unreleased
 
 - Docs: install with apt from the VSCP apt repository, https://apt.vscp.org
+
 ## 2026.12.5 - 2026-12-09
 
 - Windows packages (installer and zip) now include the libcurl and zlib DLLs the driver needs
