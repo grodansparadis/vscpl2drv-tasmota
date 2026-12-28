@@ -6,6 +6,8 @@
 [![Raspberry Pi 32-bit build](https://github.com/grodansparadis/vscpl2drv-tasmota/actions/workflows/raspberry-pi-32-build-status.yml/badge.svg)](https://github.com/grodansparadis/vscpl2drv-tasmota/actions/workflows/raspberry-pi-32-build-status.yml)
 [![Raspberry Pi 64-bit build](https://github.com/grodansparadis/vscpl2drv-tasmota/actions/workflows/raspberry-pi-64-build-status.yml/badge.svg)](https://github.com/grodansparadis/vscpl2drv-tasmota/actions/workflows/raspberry-pi-64-build-status.yml)
 
+**Documentation:** <https://grodansparadis.github.io/vscpl2drv-tasmota/>
+
 A VSCP level II driver that lets the [VSCP daemon](https://github.com/grodansparadis/vscp)
 and other VSCP host applications work with relays, plugs, lights and energy
 meters running the [Tasmota](https://tasmota.github.io) firmware on the
